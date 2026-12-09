@@ -33,7 +33,7 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Build static site
         env:
-          ASTRO_BASE: /webtag
+          ASTRO_BASE: /webrot
         run: pnpm build
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
